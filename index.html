@@ -10,10 +10,12 @@
 <p>Cats vs Christmas Tree is a mixed reality game for Meta Quest, published by Stratagenius, the Netherlands. Stratagenius is responsible for the processing of user data in this app (the data controller). This policy applies to the Cats vs Christmas Tree app. Contact: <a href="mailto:support@stratagenius.eu">support@stratagenius.eu</a>, website: <a href="https://gaming.stratagenius.eu">gaming.stratagenius.eu</a>.</p>
 
 <h2>Summary</h2>
-<p>The app processes a small amount of user data, all of it on your headset: the result of the ownership check with Meta, your game progress and, if you allow it, the height of your floor. It is used only to check that you own the game and to let you play. It is not sent to Stratagenius, not shared and not sold. The app does not receive your Meta user ID, your name, your age or your profile. You can ask us to delete your data at any time: see <a href="#deletion">How to request deletion of your data</a>.</p>
+<p>The app collects and processes a small amount of user data. Two items come from Meta: your <b>Meta user ID (USER_ID)</b> and your <b>age group (USER_AGE)</b>. All data is processed on your headset. It is used only to check that you own the game, to meet Meta's age requirements and to let you play. It is not sent to Stratagenius, not shared and not sold. You can ask us to delete your data at any time: see <a href="#deletion">How to request deletion of your data</a>.</p>
 
 <h2>What user data the app collects, processes and stores</h2>
 <ul>
+<li><b>Meta user ID (USER_ID)</b>. Source: Meta, through the Meta Platform SDK. This is the identifier of your Meta account for this app. It is processed on your headset while the game runs. The game does not store it.</li>
+<li><b>Age group (USER_AGE)</b>. Source: Meta, through the Meta Platform SDK (Get Age Category API). The value is child, teen, adult or unknown; the app does not receive your date of birth or exact age. It is processed on your headset while the game runs. The game writes one line with the age group to the headset's temporary system log, which the system overwrites by itself; the game does not save the age group in its own files.</li>
 <li><b>Ownership status</b>. Source: Meta (entitlement check). A yes or no answer to the question whether your Meta account owns the game. It is processed on your headset while the game runs and is not stored.</li>
 <li><b>Game progress</b> (coins, unlocked items, settings). Created while you play. It is stored on your headset only.</li>
 <li><b>Floor height</b>. Source: your Quest room setup, only if you give permission. It is processed on your headset while you play and is not stored.</li>
@@ -22,6 +24,8 @@
 
 <h2>How we use this data</h2>
 <ul>
+<li><b>Meta user ID</b>: used to identify your Meta account to the Meta platform for two requests when the game starts: the ownership check and the age group request. It is used for nothing else. It is not displayed, not used to build a profile, not combined with other data, and not used for ads or analytics.</li>
+<li><b>Age group</b>: requested once per game session, because the game is published for mixed ages and Meta requires such apps to request the age group. It is used only to meet that requirement. The game content is the same for every age group.</li>
 <li><b>Ownership status</b>: used to confirm that the game was obtained from the Meta Horizon Store. If the check shows that you do not own the game, the game closes.</li>
 <li><b>Game progress</b>: used so you can continue where you stopped.</li>
 <li><b>Floor height</b>: used so the tree stands on your real floor.</li>
@@ -29,24 +33,24 @@
 <p>We use data from Meta only for the purposes listed here.</p>
 
 <h2>Sharing</h2>
-<p>We do not sell, rent or share user data. The game does not send user data to Stratagenius or to third parties, and Stratagenius has no servers for this game. The ownership check takes place between your headset and Meta, which manages your Meta account. The game has no accounts of its own, no ads, no analytics or tracking, no chat, no online features and no in-app purchases.</p>
+<p>We do not sell, rent or share user data. The game does not send user data to Stratagenius or to third parties, and Stratagenius has no servers for this game. The ownership check and the age group request take place between your headset and Meta, which manages your Meta account. The game has no accounts of its own, no ads, no analytics or tracking, no chat, no online features and no in-app purchases.</p>
 
 <h2>How long data is kept</h2>
-<p>The ownership status and the floor height are held in the headset's memory only while the game runs and are discarded when it closes. Game progress stays on your headset until you delete it or uninstall the game.</p>
+<p>Your Meta user ID, age group, ownership status and floor height are held in the headset's memory only while the game runs and are discarded when it closes. Game progress stays on your headset until you delete it or uninstall the game.</p>
 
 <h2 id="deletion">How to request deletion of your data</h2>
 <p>Every user, in every country, can have their data deleted at any time, free of charge. There are two ways:</p>
 <ol>
 <li><b>Send us a deletion request.</b> Email <a href="mailto:support@stratagenius.eu?subject=Data%20deletion%20request%20-%20Cats%20vs%20Christmas%20Tree">support@stratagenius.eu</a> with the subject "Data deletion request - Cats vs Christmas Tree" and tell us what you want deleted. You do not have to give a reason. We delete the user data we hold about you and confirm this by email within 30 days.</li>
-<li><b>Delete it yourself on your headset.</b> Uninstall the game, or clear the game's storage in your Quest settings. This deletes your game progress, which is the only data the game keeps.</li>
+<li><b>Delete it yourself on your headset.</b> Uninstall the game, or clear the game's storage in your Quest settings. This deletes your game progress. Your Meta user ID and age group are discarded every time the game closes.</li>
 </ol>
-<p>We do not refuse deletion requests and we never charge a fee. The only record we keep is the email exchange about your request, for as long as needed to handle it and to show that we did. Your Meta account itself is managed by Meta; to delete data that Meta holds, use your Meta account settings.</p>
+<p>We do not refuse deletion requests and we never charge a fee. The only record we keep is the email exchange about your request, for as long as needed to handle it and to show that we did. Your Meta account itself, with the user ID and age information that Meta holds, is managed by Meta; to delete that data, use your Meta account settings.</p>
 
 <h2>Your rights</h2>
 <p>You have the right to ask which data we process about you, to have it corrected or deleted, and to object to the processing. These rights apply to all users, wherever you live. Email <a href="mailto:support@stratagenius.eu">support@stratagenius.eu</a> and we will answer within 30 days. Under the GDPR you can also file a complaint with the Dutch Data Protection Authority (Autoriteit Persoonsgegevens).</p>
 
 <h2>Children</h2>
-<p>The game is intended for players aged 13 and older and is not directed at children under 13. The game does not ask anyone for personal information. If you believe a child has sent us personal data by email, contact us and we will delete it.</p>
+<p>The game is suitable for all ages and is published as a Mixed Ages app. For children the app processes the same data as for everyone else, listed above, including the age group "child" received from Meta, and handles it in the same way. The game does not ask children for any information and has no ads, chat or purchases. Parents and guardians can email us with questions or a deletion request.</p>
 
 <h2>Changes</h2>
 <p>If this policy changes, we will update this page and the date at the top.</p>
@@ -63,10 +67,12 @@
 <p>Cats vs Christmas Tree is een mixed-reality-spel voor Meta Quest, uitgegeven door Stratagenius, Nederland. Stratagenius is verantwoordelijk voor de verwerking van gebruikersgegevens in deze app. Contact: <a href="mailto:support@stratagenius.eu">support@stratagenius.eu</a>.</p>
 
 <h2>Samenvatting</h2>
-<p>De app verwerkt een kleine hoeveelheid gebruikersgegevens, allemaal op je headset: de uitkomst van de bezitscontrole bij Meta, je voortgang in het spel en, als je dat toestaat, de hoogte van je vloer. Die gegevens worden alleen gebruikt om te controleren of je het spel bezit en om je te laten spelen. Ze worden niet naar Stratagenius gestuurd, niet gedeeld en niet verkocht. De app krijgt je Meta-gebruikers-ID, je naam, je leeftijd en je profiel niet. Je kunt altijd vragen om je gegevens te verwijderen.</p>
+<p>De app verzamelt en verwerkt een kleine hoeveelheid gebruikersgegevens. Twee gegevens komen van Meta: je <b>Meta-gebruikers-ID (USER_ID)</b> en je <b>leeftijdsgroep (USER_AGE)</b>. Alle gegevens worden op je headset verwerkt, alleen om te controleren of je het spel bezit, om aan de leeftijdseisen van Meta te voldoen en om je te laten spelen. Ze worden niet naar Stratagenius gestuurd, niet gedeeld en niet verkocht. Je kunt altijd vragen om je gegevens te verwijderen.</p>
 
 <h2>Welke gegevens de app verzamelt, verwerkt en bewaart</h2>
 <ul>
+<li><b>Meta-gebruikers-ID (USER_ID)</b>, van Meta via de Meta Platform SDK: het kenmerk van je Meta-account voor deze app. Verwerkt op je headset terwijl het spel draait. Het spel bewaart het niet.</li>
+<li><b>Leeftijdsgroep (USER_AGE)</b>, van Meta via de Meta Platform SDK: kind, tiener, volwassene of onbekend. De app krijgt geen geboortedatum of exacte leeftijd. Verwerkt op je headset terwijl het spel draait. Het spel schrijft één regel met de leeftijdsgroep naar het tijdelijke systeemlogboek van de headset, dat het systeem zelf overschrijft; het spel bewaart de leeftijdsgroep niet in eigen bestanden.</li>
 <li><b>Bezit van het spel</b>, van Meta: een ja of nee op de vraag of je Meta-account het spel bezit. Verwerkt op je headset terwijl het spel draait en niet bewaard.</li>
 <li><b>Voortgang</b> (munten, vrijgespeelde items, instellingen): alleen opgeslagen op je headset.</li>
 <li><b>Vloerhoogte</b>, uit je Quest-kamerinstelling en alleen met jouw toestemming: verwerkt terwijl je speelt en niet bewaard.</li>
@@ -75,30 +81,32 @@
 
 <h2>Waarvoor we de gegevens gebruiken</h2>
 <ul>
+<li><b>Meta-gebruikers-ID</b>: om je Meta-account bij het Meta-platform bekend te maken voor twee verzoeken bij het starten: de bezitscontrole en het opvragen van de leeftijdsgroep. Nergens anders voor. De ID wordt niet getoond, niet gebruikt voor een profiel, niet gecombineerd met andere gegevens en niet gebruikt voor reclame of analyse.</li>
+<li><b>Leeftijdsgroep</b>: één keer per spelsessie opgevraagd, omdat het spel voor alle leeftijden is en Meta dat voor zulke apps verplicht. Alleen gebruikt om aan die eis te voldoen. Het spel is voor elke leeftijdsgroep hetzelfde.</li>
 <li><b>Bezit van het spel</b>: om te bevestigen dat het spel uit de Meta Horizon Store komt. Blijkt dat je het spel niet bezit, dan sluit het af.</li>
 <li><b>Voortgang</b>: zodat je verder kunt spelen waar je was.</li>
 <li><b>Vloerhoogte</b>: zodat de boom op je echte vloer staat.</li>
 </ul>
 
 <h2>Delen</h2>
-<p>We verkopen, verhuren en delen geen gebruikersgegevens. Het spel stuurt geen gebruikersgegevens naar Stratagenius of naar anderen, en Stratagenius heeft geen servers voor dit spel. De bezitscontrole gaat tussen je headset en Meta. Het spel heeft geen eigen accounts, geen reclame, geen analyse of tracking, geen chat, geen online functies en geen aankopen in de app.</p>
+<p>We verkopen, verhuren en delen geen gebruikersgegevens. Het spel stuurt geen gebruikersgegevens naar Stratagenius of naar anderen, en Stratagenius heeft geen servers voor dit spel. De bezitscontrole en het opvragen van de leeftijdsgroep gaan tussen je headset en Meta. Het spel heeft geen eigen accounts, geen reclame, geen analyse of tracking, geen chat, geen online functies en geen aankopen in de app.</p>
 
 <h2>Hoe lang gegevens bewaard blijven</h2>
-<p>Het antwoord van de bezitscontrole en de vloerhoogte staan alleen in het geheugen van de headset zolang het spel draait. Je voortgang blijft op je headset tot je die wist of het spel verwijdert.</p>
+<p>Je Meta-gebruikers-ID, je leeftijdsgroep, het antwoord van de bezitscontrole en de vloerhoogte staan alleen in het geheugen van de headset zolang het spel draait. Je voortgang blijft op je headset tot je die wist of het spel verwijdert.</p>
 
 <h2>Verwijdering van je gegevens aanvragen</h2>
 <p>Elke gebruiker, in elk land, kan altijd en gratis gegevens laten verwijderen. Dat kan op twee manieren:</p>
 <ol>
 <li><b>Stuur ons een verwijderverzoek.</b> Mail naar <a href="mailto:support@stratagenius.eu?subject=Verwijderverzoek%20-%20Cats%20vs%20Christmas%20Tree">support@stratagenius.eu</a> met als onderwerp "Verwijderverzoek - Cats vs Christmas Tree" en schrijf wat je verwijderd wilt hebben. Een reden is niet nodig. We verwijderen de gebruikersgegevens die we van je hebben en bevestigen dat binnen 30 dagen per e-mail.</li>
-<li><b>Verwijder het zelf op je headset.</b> Verwijder het spel of wis de opslag van het spel in je Quest-instellingen. Daarmee is je voortgang weg; meer bewaart het spel niet.</li>
+<li><b>Verwijder het zelf op je headset.</b> Verwijder het spel of wis de opslag van het spel in je Quest-instellingen. Daarmee is je voortgang weg. Je Meta-gebruikers-ID en leeftijdsgroep verdwijnen elke keer dat het spel sluit.</li>
 </ol>
-<p>We weigeren geen verwijderverzoeken en vragen er nooit geld voor. We bewaren alleen de e-mails over je verzoek, zo lang als nodig is om het af te handelen en te kunnen laten zien dat we dat gedaan hebben. Je Meta-account zelf beheert Meta; gegevens die Meta heeft verwijder je via de instellingen van je Meta-account.</p>
+<p>We weigeren geen verwijderverzoeken en vragen er nooit geld voor. We bewaren alleen de e-mails over je verzoek, zo lang als nodig is om het af te handelen en te kunnen laten zien dat we dat gedaan hebben. Je Meta-account zelf, met de gebruikers-ID en leeftijdsgegevens die Meta heeft, beheert Meta; die gegevens verwijder je via de instellingen van je Meta-account.</p>
 
 <h2>Je rechten</h2>
 <p>Je mag vragen welke gegevens we van je verwerken, ze laten verbeteren of verwijderen en bezwaar maken tegen de verwerking. Dat geldt voor alle gebruikers, waar je ook woont. Mail naar <a href="mailto:support@stratagenius.eu">support@stratagenius.eu</a>; je krijgt binnen 30 dagen antwoord. Onder de AVG kun je ook een klacht indienen bij de Autoriteit Persoonsgegevens.</p>
 
 <h2>Kinderen</h2>
-<p>Het spel is bedoeld voor spelers van 13 jaar en ouder en is niet gericht op kinderen jonger dan 13. Het spel vraagt niemand om persoonsgegevens. Denk je dat een kind ons per e-mail persoonsgegevens heeft gestuurd, neem dan contact op; dan verwijderen we die.</p>
+<p>Het spel is geschikt voor alle leeftijden. Voor kinderen verwerkt de app dezelfde gegevens als voor iedereen, waaronder de leeftijdsgroep "kind" die van Meta komt, en op dezelfde manier. Het spel vraagt kinderen niet om gegevens en heeft geen reclame, chat of aankopen. Ouders en verzorgers kunnen ons mailen met vragen of een verwijderverzoek.</p>
 
 <h2>Wijzigingen en contact</h2>
 <p>Als dit beleid verandert, passen we deze pagina en de datum bovenaan aan. Stratagenius, Nederland: <a href="mailto:support@stratagenius.eu">support@stratagenius.eu</a></p>
